@@ -1,0 +1,29 @@
+first  need to install pytonh 3.11
+then some packages
+
+then project
+
+download he project
+
+I sent in WhatsApp
+
+
+
+how to run the project?
+
+
+Open a cmd prompt
+c:\users\deeks\>d:
+d:\>cd PythonSignLanguage
+d:PythonSignLanguage\>python SignDetection.py
+
+
+
+
+proposed system:
+
+d:\PythonSignLanguage \> cd sign-language-detector-flask-python-master
+
+
+d:\PythonSignLanguage\sign-language-detector-flask-python-master\>python app.py
+
